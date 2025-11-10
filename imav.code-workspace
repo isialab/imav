@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../Downloads/ISIA-IMAV-main/css"
+		},
+		{
+			"path": "../../../Downloads/ISIA-IMAV-main/csv"
+		},
+		{
+			"path": "../../../Downloads/ISIA-IMAV-main/data"
+		},
+		{
+			"path": "../../../Downloads/ISIA-IMAV-main/source"
+		}
+	],
+	"settings": {}
+}
